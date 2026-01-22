@@ -1,0 +1,22 @@
+{% extends "admin/index.html" %}
+{% load i18n %}
+
+{% block content %}
+    {{ block.super }}
+    <div class="app-list">
+        <div class="app-api module">
+            <table>
+                <caption>
+                    <a href="{% url 'calendar-view' %}" class="section" title="{% trans 'Schedule Calendar' %}">{% trans 'Schedule Calendar' %}</a>
+                </caption>
+                <tbody>
+                    <tr class="model-scheduleentry">
+                        <th scope="row"><a href="{% url 'calendar-view' %}">{% trans 'View Calendar' %}</a></th>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+{% endblock %}
